@@ -1,0 +1,990 @@
+[
+  {
+    "id": "514",
+    "group": "Ледовая арена",
+    "label": "Полное расписание",
+    "url": "https://ledokat.ru/widget/514",
+    "embed": {
+      "version": "link",
+      "url": "https://ledokat.ru/widget/514"
+    },
+    "archive": false
+  },
+  {
+    "id": "353",
+    "group": "Ледовая арена",
+    "label": "Расписание ТВ 353",
+    "url": "https://ledokat.ru/widget/353",
+    "embed": {
+      "version": "link",
+      "url": "https://ledokat.ru/widget/353"
+    },
+    "archive": true
+  },
+  {
+    "id": "253",
+    "group": "Ледовая арена",
+    "label": "Расписание ТВ 253",
+    "url": "https://ledokat.ru/widget/253",
+    "embed": {
+      "version": "link",
+      "url": "https://ledokat.ru/widget/253"
+    },
+    "archive": true
+  },
+  {
+    "id": "375",
+    "group": "Ледовая арена",
+    "label": "Бросковая зона №157",
+    "url": "https://ledokat.ru/widget/375",
+    "embed": {
+      "version": 3,
+      "hash": "f61d6947467ccd3aa5af24db320235dd",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "181",
+    "group": "Ледовая арена",
+    "label": "Ледовая арена — запись",
+    "url": "https://ledokat.ru/widget/181",
+    "embed": {
+      "version": 3,
+      "hash": "fc221309746013ac554571fbd180e1c8",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "191",
+    "group": "Ледовая арена",
+    "label": "Тренажёрный зал",
+    "url": "https://ledokat.ru/widget/191",
+    "embed": {
+      "version": 3,
+      "hash": "0aa1883c6411f7873cb83dacb17b0afc",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "78",
+    "group": "Ледовая арена",
+    "label": "Общий виджет",
+    "url": "https://ledokat.ru/widget/78",
+    "embed": {
+      "version": 1,
+      "token": "35f4a8d465e6e1edc05f3d8ab658c551"
+    },
+    "archive": true
+  },
+  {
+    "id": "81",
+    "group": "Ледовая арена",
+    "label": "Тренажёрный зал — прежний формат",
+    "url": "https://ledokat.ru/widget/81",
+    "embed": {
+      "version": 2,
+      "token": "43ec517d68b6edd3015b3edc9a11367b"
+    },
+    "archive": true
+  },
+  {
+    "id": "52",
+    "group": "Ледовая арена",
+    "label": "Ледовая арена — прежний формат",
+    "url": "https://ledokat.ru/widget/52",
+    "embed": {
+      "version": "link",
+      "url": "https://ledokat.ru/widget/52"
+    },
+    "archive": true
+  },
+  {
+    "id": "448",
+    "group": "КСП «Текстильщик»",
+    "label": "Игровая площадка",
+    "url": "https://ledokat.ru/widget/448",
+    "embed": {
+      "version": 3,
+      "hash": "9b70e8fe62e40c570a322f1b0b659098",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "447",
+    "group": "КСП «Текстильщик»",
+    "label": "Комплексная площадка",
+    "url": "https://ledokat.ru/widget/447",
+    "embed": {
+      "version": 3,
+      "hash": "9a96876e2f8f3dc4f3cf45f02c61c0c1",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "294",
+    "group": "КСП «Текстильщик»",
+    "label": "Спортивно-тренировочная площадка",
+    "url": "https://ledokat.ru/widget/294",
+    "embed": {
+      "version": 3,
+      "hash": "6883966fd8f918a4aa29be29d2c386fb",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "293",
+    "group": "КСП «Текстильщик»",
+    "label": "Хоккейная площадка",
+    "url": "https://ledokat.ru/widget/293",
+    "embed": {
+      "version": 3,
+      "hash": "53c3bce66e43be4f209556518c2fcb54",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "342",
+    "group": "КСП «Текстильщик»",
+    "label": "Хоккейная площадка — расписание ТВ",
+    "url": "https://ledokat.ru/widget/342",
+    "embed": {
+      "version": "link",
+      "url": "https://ledokat.ru/widget/342"
+    },
+    "archive": false
+  },
+  {
+    "id": "481",
+    "group": "ВСК «Металлист»",
+    "label": "Хоккейная коробка",
+    "url": "https://ledokat.ru/widget/481",
+    "embed": {
+      "version": 3,
+      "hash": "9461cce28ebe3e76fb4b931c35a169b0",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "480",
+    "group": "ВСК «Металлист»",
+    "label": "Пляжная площадка №2",
+    "url": "https://ledokat.ru/widget/480",
+    "embed": {
+      "version": 3,
+      "hash": "6ea2ef7311b482724a9b7b0bc0dd85c6",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "378",
+    "group": "ВСК «Металлист»",
+    "label": "Падел-теннис",
+    "url": "https://ledokat.ru/widget/378",
+    "embed": {
+      "version": 3,
+      "hash": "8bf1211fd4b7b94528899de0a43b9fb3",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "291",
+    "group": "ВСК «Металлист»",
+    "label": "Пляжная площадка №1",
+    "url": "https://ledokat.ru/widget/291",
+    "embed": {
+      "version": 3,
+      "hash": "9c838d2e45b2ad1094d42f4ef36764f6",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "290",
+    "group": "ВСК «Металлист»",
+    "label": "Зал №206",
+    "url": "https://ledokat.ru/widget/290",
+    "embed": {
+      "version": 3,
+      "hash": "f90f2aca5c640289d0a29417bcb63a37",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "289",
+    "group": "ВСК «Металлист»",
+    "label": "Теннисный корт",
+    "url": "https://ledokat.ru/widget/289",
+    "embed": {
+      "version": 3,
+      "hash": "839ab46820b524afda05122893c2fe8e",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "288",
+    "group": "ВСК «Металлист»",
+    "label": "Баскетбол",
+    "url": "https://ledokat.ru/widget/288",
+    "embed": {
+      "version": 3,
+      "hash": "48aedb8880cab8c45637abc7493ecddd",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "287",
+    "group": "ВСК «Металлист»",
+    "label": "Волейбол",
+    "url": "https://ledokat.ru/widget/287",
+    "embed": {
+      "version": 3,
+      "hash": "918317b57931b6b7a7d29490fe5ec9f9",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "286",
+    "group": "ВСК «Металлист»",
+    "label": "Запасное футбольное поле",
+    "url": "https://ledokat.ru/widget/286",
+    "embed": {
+      "version": 3,
+      "hash": "16a5cdae362b8d27a1d8f8c7b78b4330",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "285",
+    "group": "ВСК «Металлист»",
+    "label": "Основное футбольное поле",
+    "url": "https://ledokat.ru/widget/285",
+    "embed": {
+      "version": 3,
+      "hash": "0e01938fc48a2cfb5f2217fbfb00722d",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "243",
+    "group": "ВСК «Металлист»",
+    "label": "Тренажёрный зал",
+    "url": "https://ledokat.ru/widget/243",
+    "embed": {
+      "version": 3,
+      "hash": "cb70ab375662576bd1ac5aaf16b3fca4",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "242",
+    "group": "ВСК «Металлист»",
+    "label": "Аэробика",
+    "url": "https://ledokat.ru/widget/242",
+    "embed": {
+      "version": 3,
+      "hash": "e4a6222cdb5b34375400904f03d8e6a5",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "241",
+    "group": "ВСК «Металлист»",
+    "label": "Игровой зал",
+    "url": "https://ledokat.ru/widget/241",
+    "embed": {
+      "version": 3,
+      "hash": "f340f1b1f65b6df5b5e3f94d95b11daf",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "240",
+    "group": "ВСК «Металлист»",
+    "label": "ОФП",
+    "url": "https://ledokat.ru/widget/240",
+    "embed": {
+      "version": 3,
+      "hash": "335f5352088d7d9bf74191e006d8e24c",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "233",
+    "group": "ВСК «Металлист»",
+    "label": "Хоккейная коробка — вариант 233",
+    "url": "https://ledokat.ru/widget/233",
+    "embed": {
+      "version": 3,
+      "hash": "e165421110ba03099a1c0393373c5b43",
+      "color": "#03a9f4"
+    },
+    "archive": true
+  },
+  {
+    "id": "209",
+    "group": "ВСК «Металлист»",
+    "label": "Бассейн",
+    "url": "https://ledokat.ru/widget/209",
+    "embed": {
+      "version": 3,
+      "hash": "b1d10e7bafa4421218a51b1e1f1b0ba2",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "142",
+    "group": "ВСК «Металлист»",
+    "label": "Общий виджет",
+    "url": "https://ledokat.ru/widget/142",
+    "embed": {
+      "version": 1,
+      "token": "a8baa56554f96369ab93e4f3bb068c22"
+    },
+    "archive": true
+  },
+  {
+    "id": "167",
+    "group": "ВСК «Металлист»",
+    "label": "Бассейн — вариант 167",
+    "url": "https://ledokat.ru/widget/167",
+    "embed": {
+      "version": 2,
+      "token": "5878a7ab84fb43402106c575658472fa"
+    },
+    "archive": true
+  },
+  {
+    "id": "137",
+    "group": "ВСК «Металлист»",
+    "label": "Основное поле — прежний формат",
+    "url": "https://ledokat.ru/widget/137",
+    "embed": {
+      "version": 2,
+      "token": "3988c7f88ebcb58c6ce932b957b6f332"
+    },
+    "archive": true
+  },
+  {
+    "id": "130",
+    "group": "ВСК «Металлист»",
+    "label": "Бассейн — вариант 130",
+    "url": "https://ledokat.ru/widget/130",
+    "embed": {
+      "version": 2,
+      "token": "9b8619251a19057cff70779273e95aa6"
+    },
+    "archive": true
+  },
+  {
+    "id": "372",
+    "group": "ВСК «Вымпел»",
+    "label": "Бассейн — полное расписание",
+    "url": "https://ledokat.ru/widget/372",
+    "embed": {
+      "version": "link",
+      "url": "https://ledokat.ru/widget/372"
+    },
+    "archive": false
+  },
+  {
+    "id": "292",
+    "group": "ВСК «Вымпел»",
+    "label": "Бассейн",
+    "url": "https://ledokat.ru/widget/292",
+    "embed": {
+      "version": 3,
+      "hash": "1700002963a49da13542e0726b7bb758",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "201",
+    "group": "ВСК «Вымпел»",
+    "label": "Бассейн 2",
+    "url": "https://ledokat.ru/widget/201",
+    "embed": {
+      "version": 3,
+      "hash": "757b505cfd34c64c85ca5b5690ee5293",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "194",
+    "group": "ВСК «Вымпел»",
+    "label": "Игровой зал",
+    "url": "https://ledokat.ru/widget/194",
+    "embed": {
+      "version": 3,
+      "hash": "a597e50502f5ff68e3e25b9114205d4a",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "193",
+    "group": "ВСК «Вымпел»",
+    "label": "Хореография",
+    "url": "https://ledokat.ru/widget/193",
+    "embed": {
+      "version": 3,
+      "hash": "bd686fd640be98efaae0091fa301e613",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "192",
+    "group": "ВСК «Вымпел»",
+    "label": "Чаша бассейна",
+    "url": "https://ledokat.ru/widget/192",
+    "embed": {
+      "version": 3,
+      "hash": "58a2fc6ed39fd083f55d4182bf88826d",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "127",
+    "group": "ВСК «Вымпел»",
+    "label": "Общий виджет",
+    "url": "https://ledokat.ru/widget/127",
+    "embed": {
+      "version": 1,
+      "token": "ec5decca5ed3d6b8079e2e7e7bacc9f2"
+    },
+    "archive": true
+  },
+  {
+    "id": "166",
+    "group": "ВСК «Вымпел»",
+    "label": "Бассейн — вариант 166",
+    "url": "https://ledokat.ru/widget/166",
+    "embed": {
+      "version": 2,
+      "token": "7e7757b1e12abcb736ab9a754ffb617a"
+    },
+    "archive": true
+  },
+  {
+    "id": "83",
+    "group": "ВСК «Вымпел»",
+    "label": "Игровой зал — прежний формат",
+    "url": "https://ledokat.ru/widget/83",
+    "embed": {
+      "version": 2,
+      "token": "fe9fc289c3ff0af142b6d3bead98a923"
+    },
+    "archive": true
+  },
+  {
+    "id": "82",
+    "group": "ВСК «Вымпел»",
+    "label": "Хореография — прежний формат",
+    "url": "https://ledokat.ru/widget/82",
+    "embed": {
+      "version": 2,
+      "token": "9778d5d219c5080b9a6a17bef029331c"
+    },
+    "archive": true
+  },
+  {
+    "id": "129",
+    "group": "ВСК «Вымпел»",
+    "label": "Бассейн — вариант 129",
+    "url": "https://ledokat.ru/widget/129",
+    "embed": {
+      "version": 2,
+      "token": "d1f491a404d6854880943e5c3cd9ca25"
+    },
+    "archive": true
+  },
+  {
+    "id": "462",
+    "group": "Центральное ядро",
+    "label": "Настольный теннис — стол 1",
+    "url": "https://ledokat.ru/widget/462",
+    "embed": {
+      "version": 3,
+      "hash": "51d92be1c60d1db1d2e5e7a07da55b26",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "454",
+    "group": "Центральное ядро",
+    "label": "Зал №206",
+    "url": "https://ledokat.ru/widget/454",
+    "embed": {
+      "version": 3,
+      "hash": "e44fea3bec53bcea3b7513ccef5857ac",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "453",
+    "group": "Центральное ядро",
+    "label": "Зал №203",
+    "url": "https://ledokat.ru/widget/453",
+    "embed": {
+      "version": 3,
+      "hash": "49ae49a23f67c759bf4fc791ba842aa2",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "388",
+    "group": "Центральное ядро",
+    "label": "Теннисный корт №1",
+    "url": "https://ledokat.ru/widget/388",
+    "embed": {
+      "version": 3,
+      "hash": "d9fc5b73a8d78fad3d6dffe419384e70",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "391",
+    "group": "Центральное ядро",
+    "label": "Теннисный корт №4",
+    "url": "https://ledokat.ru/widget/391",
+    "embed": {
+      "version": 3,
+      "hash": "5a4b25aaed25c2ee1b74de72dc03c14e",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "390",
+    "group": "Центральное ядро",
+    "label": "Теннисный корт №3",
+    "url": "https://ledokat.ru/widget/390",
+    "embed": {
+      "version": 3,
+      "hash": "a01a0380ca3c61428c26a231f0e49a09",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "389",
+    "group": "Центральное ядро",
+    "label": "Теннисный корт №2",
+    "url": "https://ledokat.ru/widget/389",
+    "embed": {
+      "version": 3,
+      "hash": "c86a7ee3d8ef0b551ed58e354a836f2b",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "387",
+    "group": "Центральное ядро",
+    "label": "Теннисный корт №5",
+    "url": "https://ledokat.ru/widget/387",
+    "embed": {
+      "version": 3,
+      "hash": "8efb100a295c0c690931222ff4467bb8",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "376",
+    "group": "Центральное ядро",
+    "label": "Настольный теннис — стол 2",
+    "url": "https://ledokat.ru/widget/376",
+    "embed": {
+      "version": 3,
+      "hash": "142949df56ea8ae0be8b5306971900a4",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "249",
+    "group": "Центральное ядро",
+    "label": "Зал №208",
+    "url": "https://ledokat.ru/widget/249",
+    "embed": {
+      "version": 3,
+      "hash": "077e29b11be80ab57e1a2ecabb7da330",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "302",
+    "group": "Центральное ядро",
+    "label": "Баскетбол №1",
+    "url": "https://ledokat.ru/widget/302",
+    "embed": {
+      "version": 3,
+      "hash": "577bcc914f9e55d5e4e4f82f9f00e7d4",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "281",
+    "group": "Центральное ядро",
+    "label": "Баскетбол №2",
+    "url": "https://ledokat.ru/widget/281",
+    "embed": {
+      "version": 3,
+      "hash": "e3796ae838835da0b6f6ea37bcf8bcb7",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "280",
+    "group": "Центральное ядро",
+    "label": "Баскетбол №1 — вариант 280",
+    "url": "https://ledokat.ru/widget/280",
+    "embed": {
+      "version": 3,
+      "hash": "92c8c96e4c37100777c7190b76d28233",
+      "color": "#03a9f4"
+    },
+    "archive": true
+  },
+  {
+    "id": "271",
+    "group": "Центральное ядро",
+    "label": "Теннисный корт №1 — вариант 271",
+    "url": "https://ledokat.ru/widget/271",
+    "embed": {
+      "version": 3,
+      "hash": "7f100b7b36092fb9b06dfb4fac360931",
+      "color": "#2296f3"
+    },
+    "archive": true
+  },
+  {
+    "id": "274",
+    "group": "Центральное ядро",
+    "label": "Теннисный корт №4 — вариант 274",
+    "url": "https://ledokat.ru/widget/274",
+    "embed": {
+      "version": 3,
+      "hash": "d947bf06a885db0d477d707121934ff8",
+      "color": "#03a9f4"
+    },
+    "archive": true
+  },
+  {
+    "id": "273",
+    "group": "Центральное ядро",
+    "label": "Теннисный корт №3 — вариант 273",
+    "url": "https://ledokat.ru/widget/273",
+    "embed": {
+      "version": 3,
+      "hash": "4734ba6f3de83d861c3176a6273cac6d",
+      "color": "#03a9f4"
+    },
+    "archive": true
+  },
+  {
+    "id": "272",
+    "group": "Центральное ядро",
+    "label": "Теннисный корт №2 — вариант 272",
+    "url": "https://ledokat.ru/widget/272",
+    "embed": {
+      "version": 3,
+      "hash": "7a614fd06c325499f1680b9896beedeb",
+      "color": "#03a9f4"
+    },
+    "archive": true
+  },
+  {
+    "id": "279",
+    "group": "Центральное ядро",
+    "label": "Волейбол №4",
+    "url": "https://ledokat.ru/widget/279",
+    "embed": {
+      "version": 3,
+      "hash": "d395771085aab05244a4fb8fd91bf4ee",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "278",
+    "group": "Центральное ядро",
+    "label": "Волейбол №3",
+    "url": "https://ledokat.ru/widget/278",
+    "embed": {
+      "version": 3,
+      "hash": "07cdfd23373b17c6b337251c22b7ea57",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "277",
+    "group": "Центральное ядро",
+    "label": "Волейбол №2",
+    "url": "https://ledokat.ru/widget/277",
+    "embed": {
+      "version": 3,
+      "hash": "20f07591c6fcb220ffe637cda29bb3f6",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "276",
+    "group": "Центральное ядро",
+    "label": "Волейбол №1",
+    "url": "https://ledokat.ru/widget/276",
+    "embed": {
+      "version": 3,
+      "hash": "db8e1af0cb3aca1ae2d0018624204529",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "263",
+    "group": "Центральное ядро",
+    "label": "Запасное футбольное поле",
+    "url": "https://ledokat.ru/widget/263",
+    "embed": {
+      "version": 3,
+      "hash": "8c19f571e251e61cb8dd3612f26d5ecf",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "252",
+    "group": "Центральное ядро",
+    "label": "Основное футбольное поле",
+    "url": "https://ledokat.ru/widget/252",
+    "embed": {
+      "version": 3,
+      "hash": "03c6b06952c750899bb03d998e631860",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "248",
+    "group": "Центральное ядро",
+    "label": "Зал №201",
+    "url": "https://ledokat.ru/widget/248",
+    "embed": {
+      "version": 3,
+      "hash": "621bf66ddb7c962aa0d22ac97d69b793",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "239",
+    "group": "Центральное ядро",
+    "label": "Универсальная площадка",
+    "url": "https://ledokat.ru/widget/239",
+    "embed": {
+      "version": 3,
+      "hash": "555d6702c950ecb729a966504af0a635",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "138",
+    "group": "Центральное ядро",
+    "label": "Запасное поле — прежний формат",
+    "url": "https://ledokat.ru/widget/138",
+    "embed": {
+      "version": 2,
+      "token": "013d407166ec4fa56eb1e1f8cbe183b9"
+    },
+    "archive": true
+  },
+  {
+    "id": "141",
+    "group": "Центральное ядро",
+    "label": "Общий виджет",
+    "url": "https://ledokat.ru/widget/141",
+    "embed": {
+      "version": 1,
+      "token": "0f28b5d49b3020afeecd95b4009adf4c"
+    },
+    "archive": true
+  },
+  {
+    "id": "139",
+    "group": "Центральное ядро",
+    "label": "Основное поле — прежний формат",
+    "url": "https://ledokat.ru/widget/139",
+    "embed": {
+      "version": 2,
+      "token": "e00da03b685a0dd18fb6a08af0923de0"
+    },
+    "archive": true
+  },
+  {
+    "id": "301",
+    "group": "Четырёхзальный корпус",
+    "label": "Гимнастическая площадка ОФП",
+    "url": "https://ledokat.ru/widget/301",
+    "embed": {
+      "version": 3,
+      "hash": "34ed066df378efacc9b924ec161e7639",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "300",
+    "group": "Четырёхзальный корпус",
+    "label": "Баскетбол №3",
+    "url": "https://ledokat.ru/widget/300",
+    "embed": {
+      "version": 3,
+      "hash": "94f6d7e04a4d452035300f18b984988c",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "299",
+    "group": "Четырёхзальный корпус",
+    "label": "Теннисный корт №10",
+    "url": "https://ledokat.ru/widget/299",
+    "embed": {
+      "version": 3,
+      "hash": "ef0d3930a7b6c95bd2b32ed45989c61f",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "298",
+    "group": "Четырёхзальный корпус",
+    "label": "Теннисный корт №9",
+    "url": "https://ledokat.ru/widget/298",
+    "embed": {
+      "version": 3,
+      "hash": "26e359e83860db1d11b6acca57d8ea88",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "297",
+    "group": "Четырёхзальный корпус",
+    "label": "Теннисный корт №8",
+    "url": "https://ledokat.ru/widget/297",
+    "embed": {
+      "version": 3,
+      "hash": "9fd81843ad7f202f26c1a174c7357585",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "296",
+    "group": "Четырёхзальный корпус",
+    "label": "Теннисный корт №7",
+    "url": "https://ledokat.ru/widget/296",
+    "embed": {
+      "version": 3,
+      "hash": "d296c101daa88a51f6ca8cfc1ac79b50",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "295",
+    "group": "Четырёхзальный корпус",
+    "label": "Теннисный корт №6",
+    "url": "https://ledokat.ru/widget/295",
+    "embed": {
+      "version": 3,
+      "hash": "49182f81e6a13cf5eaa496d51fea6406",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "247",
+    "group": "Четырёхзальный корпус",
+    "label": "Зал единоборств №201",
+    "url": "https://ledokat.ru/widget/247",
+    "embed": {
+      "version": 3,
+      "hash": "3cec07e9ba5f5bb252d13f5f431e4bbb",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "246",
+    "group": "Четырёхзальный корпус",
+    "label": "Гимнастический зал",
+    "url": "https://ledokat.ru/widget/246",
+    "embed": {
+      "version": 3,
+      "hash": "38db3aed920cf82ab059bfccbd02be6a",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "245",
+    "group": "Четырёхзальный корпус",
+    "label": "Игровой зал",
+    "url": "https://ledokat.ru/widget/245",
+    "embed": {
+      "version": 3,
+      "hash": "0266e33d3f546cb5436a10798e657d97",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  },
+  {
+    "id": "244",
+    "group": "Четырёхзальный корпус",
+    "label": "Универсальный зал №203",
+    "url": "https://ledokat.ru/widget/244",
+    "embed": {
+      "version": 3,
+      "hash": "9188905e74c28e489b44e954ec0b9bca",
+      "color": "#03a9f4"
+    },
+    "archive": false
+  }
+]

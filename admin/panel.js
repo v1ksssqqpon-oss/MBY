@@ -1,0 +1,53 @@
+'use strict';
+const $=s=>document.querySelector(s);let pages={},news=[],backups=[],revision=0,csrf='',selected=null,currentNewsId=null,changed=false,newsDirty=false;
+const report=text=>{$('#status').textContent=text;};
+async function api(action,input){
+ const response=await fetch('api?action='+action,{method:input?'POST':'GET',credentials:'same-origin',cache:'no-store',headers:input?{'Content-Type':'application/json','X-CSRF-Token':csrf}:{},body:input?JSON.stringify({...input,revision}):undefined});
+ if(response.status===404||response.status===405)throw Error('Запущен сервер без админки. Закройте файловый сервер, запустите START.cmd или npm start и откройте адрес из его окна.');
+ let result;try{result=await response.json();}catch{throw Error('Сервер недоступен. Запустите START.cmd или npm start и откройте адрес из его окна.');}
+ if(!response.ok){if(response.status===401&&action!=='login'){$('#dashboard').hidden=true;$('#login-view').hidden=false;$('#logout').hidden=true;}throw Error(result.error||'Ошибка сервера.');}
+ if(result.csrf)csrf=result.csrf;return result;
+}
+function assign(data){pages=data.pages;news=data.news;backups=data.backups;revision=data.revision;}
+function field(label,value,tag='input'){const wrapper=document.createElement('label');wrapper.textContent=label;const input=document.createElement(tag);input.value=value;wrapper.append(input);return {wrapper,input};}
+function renderList(){
+ const root=$('#pages');root.replaceChildren();const q=$('#search').value.toLocaleLowerCase('ru');const entries=Object.entries(pages).filter(([path,page])=>(page.title+' '+path).toLocaleLowerCase('ru').includes(q));$('#count').textContent=entries.length+' страниц';
+ for(const [path,page] of entries){const b=document.createElement('button');b.type='button';b.textContent=page.title;const sub=document.createElement('small');sub.textContent=path;b.append(sub);if(path===selected)b.setAttribute('aria-current','page');b.onclick=()=>select(path);root.append(b);}
+}
+function select(path){
+ if(changed&&!confirm('Перейти без сохранения изменений страницы?'))return;selected=path;changed=false;const p=pages[path];$('#editor-fields').disabled=false;$('#editor-heading').textContent=p.title;$('#page-title').value=p.title;$('#page-path').textContent=path;
+ $('#paragraphs').replaceChildren();p.blocks.forEach((text,i)=>{const f=field('Текст '+(i+1),text,'textarea');f.input.dataset.paragraph=i;f.input.rows=Math.min(8,Math.max(2,Math.ceil(text.length/85)));$('#paragraphs').append(f.wrapper);});
+ $('#links').replaceChildren();p.links.forEach(link=>{const row=document.createElement('div');row.className='link-row';row.append(field('Название ссылки',link.text).wrapper,field('Адрес',link.url).wrapper);$('#links').append(row);});$('#widget-ids').value=(p.widgets||[]).join('\n');$('#preview').href='../#page='+encodeURIComponent(path);renderList();
+}
+function resetNews(){currentNewsId=null;newsDirty=false;$('#news-form').reset();$('#news-date').value=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Moscow'}).format(new Date());$('#news-editor-heading').textContent='Новая публикация';$('#delete-news').hidden=true;if(globalThis.NewsPhoto)NewsPhoto.set();const photoStatus=$('#news-photo-status');if(photoStatus)photoStatus.textContent='';}
+function renderNews(){
+ const root=$('#news-list');root.replaceChildren();if(!news.length)root.textContent='Пока нет новостей. Создайте первую публикацию.';
+ for(const item of [...news].sort((a,b)=>b.date.localeCompare(a.date))){const b=document.createElement('button');b.type='button';b.textContent=item.title;const meta=document.createElement('small');meta.textContent=item.date+' · '+(item.status==='published'?'Опубликована':'Черновик');b.append(meta);b.onclick=()=>{if(newsDirty&&!confirm('Перейти без сохранения текущей новости?'))return;currentNewsId=item.id;if(globalThis.NewsPhoto)NewsPhoto.set(item.image||'');$('#news-photo-status').textContent='';$('#news-title-input').value=item.title;$('#news-date').value=item.date;$('#news-text').value=item.text;$('#news-status').value=item.status;$('#news-editor-heading').textContent='Редактирование новости';$('#delete-news').hidden=false;newsDirty=false;};root.append(b);}
+}
+function download(name,value){const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function copy(){return {format:'sportkorolev-backup',version:1,createdAt:new Date().toISOString(),pages,news};}
+function renderBackups(){
+ const root=$('#backup-list');root.replaceChildren();if(!backups.length)root.textContent='Резервных копий пока нет.';
+ for(const entry of backups){const row=document.createElement('div');row.className='backup-row';const info=document.createElement('div');const title=document.createElement('b');title.textContent=entry.label;const date=document.createElement('small');date.textContent=new Date(entry.copy.createdAt).toLocaleString('ru-RU',{timeZone:'Europe/Moscow'})+' МСК';info.append(title,date);const get=document.createElement('button');get.textContent='Скачать';get.onclick=()=>download('sportkorolev-backup-'+entry.id+'.json',entry.copy);const restore=document.createElement('button');restore.textContent='Восстановить';restore.onclick=()=>restoreCopy(entry.copy);row.append(info,get,restore);root.append(row);}
+}
+async function restoreCopy(input){
+ try{if(input?.format!=='sportkorolev-backup'||input.version!==1)throw Error('Неверный формат резервной копии.');AdminModel.validatePages(input.pages);AdminModel.validateNews(input.news);if(!confirm('Восстановить страницы и новости на сайте? Несохранённые правки будут потеряны. Текущее состояние будет сохранено в резервных копиях.'))return;
+ assign(await api('restore',{copy:input}));changed=false;newsDirty=false;select(Object.keys(pages)[0]);renderNews();resetNews();renderBackups();report('Данные восстановлены на сервере.');}catch(error){report(error.message);}
+}
+async function load(){assign(await api('snapshot'));$('#login-view').hidden=true;$('#dashboard').hidden=false;$('#logout').hidden=false;select(Object.keys(pages)[0]);renderNews();resetNews();renderBackups();try{$('#migrate-news').hidden=!localStorage.getItem('sportkorolev-demo-news-v1');}catch{}}
+$('#login-form').onsubmit=async event=>{event.preventDefault();const form=event.currentTarget;try{await api('login',{login:form.elements.login.value,password:form.elements.password.value});form.reset();$('#login-error').textContent='';await load();}catch(error){$('#login-error').textContent=error.message;}};
+$('#logout').onclick=async()=>{if((changed||newsDirty)&&!confirm('Выйти без сохранения правок?'))return;try{await api('logout',{});changed=false;newsDirty=false;location.reload();}catch(error){report(error.message);}};
+$('#search').oninput=renderList;$('#editor-form').oninput=()=>{changed=true;};
+$('#editor-form').onsubmit=async event=>{event.preventDefault();try{const texts=[...document.querySelectorAll('[data-paragraph]')].map(x=>x.value),links=[...$('#links').children].map(row=>{const values=row.querySelectorAll('input');return {text:values[0].value,url:values[1].value};});const page=AdminModel.update(pages[selected],$('#page-title').value,texts,links,$('#widget-ids').value);assign(await api('page',{path:selected,page}));changed=false;renderList();renderBackups();$('#editor-heading').textContent=page.title;report('Страница сохранена на сервере и обновлена на сайте.');}catch(error){report(error.message);}};
+$('#export').onclick=()=>download('content.json',pages);
+document.querySelectorAll('[data-admin-tab]').forEach(button=>button.onclick=()=>{if((changed||newsDirty)&&!confirm('Перейти без сохранения правок?'))return;if(changed){changed=false;select(selected);}if(newsDirty)resetNews();document.querySelectorAll('[data-admin-tab]').forEach(tab=>tab.setAttribute('aria-selected',String(tab===button)));document.querySelectorAll('[data-admin-view]').forEach(view=>view.hidden=view.dataset.adminView!==button.dataset.adminTab);$('#preview').href='../'+(button.dataset.adminTab==='news'?'#news':'');});
+$('#new-news').onclick=()=>{if(!newsDirty||confirm('Создать новую новость без сохранения текущей?'))resetNews();};$('#news-form').oninput=()=>{newsDirty=true;};
+$('#news-form').onsubmit=async event=>{event.preventDefault();try{const item={id:currentNewsId||crypto.randomUUID(),title:$('#news-title-input').value,text:$('#news-text').value,date:$('#news-date').value,status:$('#news-status').value,image:await NewsPhoto.get()};const updated=AdminModel.validateNews([...news.filter(x=>x.id!==item.id),item]);assign(await api('news',{news:updated}));currentNewsId=item.id;newsDirty=false;$('#delete-news').hidden=false;renderNews();renderBackups();report(item.status==='published'?'Новость опубликована на сайте. Обновите главную страницу.':'Черновик сохранён на сервере и скрыт от посетителей.');}catch(error){report(error.message);}};
+$('#delete-news').onclick=async()=>{if(!currentNewsId||!confirm('Удалить новость с сайта? Предыдущее состояние сохранится в резервных копиях.'))return;try{assign(await api('news',{news:news.filter(x=>x.id!==currentNewsId)}));resetNews();renderNews();renderBackups();report('Новость удалена с сайта.');}catch(error){report(error.message);}};
+$('#export-news').onclick=()=>download('news.json',news);
+$('#create-backup').onclick=async()=>{try{assign(await api('backup',{}));renderBackups();report('Резервная копия сохранена на сервере.');}catch(error){report(error.message);}};
+$('#download-backup').onclick=()=>download('sportkorolev-backup-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json',copy());
+$('#import-backup').onchange=async event=>{const file=event.target.files[0];if(!file)return;try{if(file.size>10*1024*1024)throw Error('Максимальный размер — 10 МБ.');await restoreCopy(JSON.parse(await file.text()));}catch(error){report(error.message);}finally{event.target.value='';}};
+$('#migrate-news').onclick=async()=>{try{const old=AdminModel.validateNews(JSON.parse(localStorage.getItem('sportkorolev-demo-news-v1')||'[]'));if(!confirm('Перенести '+old.length+' новостей из прежней версии на сервер? Записи со статусом «Опубликована» станут видны посетителям.'))return;assign(await api('news',{news:[...news,...old.filter(n=>!news.some(x=>x.id===n.id))]}));renderNews();renderBackups();report('Новости перенесены на сервер.');}catch(error){report(error.message);}};
+window.addEventListener('beforeunload',event=>{if(changed||newsDirty){event.preventDefault();event.returnValue='';}});
+(async()=>{try{const status=await api('status');if(status.authenticated)await load();}catch(error){report(error.message);}})();
